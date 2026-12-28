@@ -27,16 +27,16 @@
         "worker:check": "tsc -p worker"
     },
     "devDependencies": {
-        "@cloudflare/workers-types": "^5.20261217.1",
-        "@sveltejs/adapter-static": "^4.0.1",
-        "@sveltejs/kit": "^3.5.3",
-        "@sveltejs/vite-plugin-svelte": "^7.3.3",
-        "svelte": "^5.61.1",
-        "svelte-check": "^4.8.1",
+        "@cloudflare/workers-types": "^5.20261223.1",
+        "@sveltejs/adapter-static": "^4.0.2",
+        "@sveltejs/kit": "^3.7.0",
+        "@sveltejs/vite-plugin-svelte": "^7.4.0",
+        "svelte": "^5.63.0",
+        "svelte-check": "^4.8.2",
         "typescript": "~6.0.2",
-        "vite": "^8.4.4",
+        "vite": "^8.4.6",
         "vitest": "^5.1.2",
-        "wrangler": "^4.176.0"
+        "wrangler": "^4.177.0"
     },
     "dependencies": {
         "fflate": "^0.8.4",
